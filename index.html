@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>X & O</title>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <audio src="mixkit-clear-mouse-clicks-2997.mp3" id="clickSound"></audio>
+    <section class="players">
+        <input type="text" placeholder="խաղացող X" id="player1">
+        <input type="text" placeholder="խաղացող O" id="player2">
+    </section>
+    <section class="platform">
+        <div class="sel" onclick="logic(this)"></div>
+        <div class="sel" onclick="logic(this)"></div>
+        <div class="sel" onclick="logic(this)"></div>
+
+        <div class="sel" onclick="logic(this)"></div>
+        <div class="sel" onclick="logic(this)"></div>
+        <div class="sel" onclick="logic(this)"></div>
+
+        <div class="sel" onclick="logic(this)"></div>
+        <div class="sel" onclick="logic(this)"></div>
+        <div class="sel" onclick="logic(this)"></div>
+
+
+    </section>
+    <section id="vin">
+        <p id="close"><img
+                src="close-sticker-close-rectangular-label-isolated-white-background-close-sticker-close-label-303034249.webp" onclick="pakel()">
+        </p>
+        <p id="winName">
+        GAME WINNER
+        </p>
+
+    </section>
+
+</body>
+
+</html>
